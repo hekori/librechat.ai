@@ -6,6 +6,7 @@
     "digitalocean",
     "docker_linux",
     "huggingface",
+    "ossdeploy",
     "railway",
     "---隧道与代理---",
     "cloudflare",

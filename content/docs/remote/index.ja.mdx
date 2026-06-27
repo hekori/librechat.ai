@@ -27,6 +27,7 @@ LibreChatを実行するための最小要件:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [DigitalOcean](/docs/remote/digitalocean) | クラウドインフラ | 直感的なインターフェース、安定した価格設定 | ネットワークのフットプリントが小さい | 愛好家や中小企業に最適 | ✅ よく知られており、信頼性が高い |
 | [HuggingFace](/docs/remote/huggingface) | AI/MLソリューション | ML/NLPに特化 | MLアプリケーションに特化 | AI/MLの取り組みに最適 | ✅ 無料 |
+| [OSSDeploy](/docs/remote/ossdeploy) | マネージドホスティング | 完全マネージド、ユーザー管理、LLMと画像モデル付属 | 低レベルの制御は少ない | ワンクリックのマネージドLibreChat、日割り請求 | ✅ 最も簡単 |
 | [Railway](/docs/remote/railway) | アプリデプロイメント | アプリのデプロイが簡素化されている | コンテナへのアクセスが制限されている | 非常に簡単に開始できる | ✅ 簡単 |
 
 ### ネットワークサービス [#network-services]
@@ -49,7 +50,7 @@ LibreChatを実行するための最小要件:
 
 ## クラウドベンダーの統合と設定 [#cloud-vendor-integration-and-configuration]
 
-クラウドベンダーとの統合レベルは多岐にわたります。[Railway](/docs/remote/railway) のようにワンクリックで LibreChat をデプロイできるプラットフォームから、Terraform を使用した Azure のような Infrastructure as Code ツールを活用するプラットフォーム、そして [DigitalOcean](/docs/remote/digitalocean)、Linode、Hetzner に代表されるような、手動設定が必要な従来の VM セットアップまで様々です。
+クラウドベンダーとの統合レベルは多岐にわたります。[OSSDeploy](/docs/remote/ossdeploy) のような完全マネージドのワンクリックサービスから、[Railway](/docs/remote/railway) のようにワンクリックで LibreChat をデプロイできるプラットフォーム、Terraform を使用した Azure のような Infrastructure as Code ツールを活用するプラットフォーム、そして [DigitalOcean](/docs/remote/digitalocean)、Linode、Hetzner に代表されるような、手動設定が必要な従来の VM セットアップまで様々です。
 
 ## 重要なセキュリティ上の考慮事項 [#essential-security-considerations]
 
@@ -118,6 +119,7 @@ Platform as a Service (PaaS) は、クラウド上に開発およびデプロイ
 
 ### 4. ワンクリックデプロイ (PaaS) [#4-one-click-deployment-paas]
 
+- [OSSDeploy](/docs/remote/ossdeploy): ワンクリックデプロイと日割り請求に対応した完全マネージドの LibreChat
 - [Railway](/docs/remote/railway): 人気のワンクリックデプロイソリューション
 - Zeabur: 手間のかからないワンクリックデプロイソリューションの先駆者。
 

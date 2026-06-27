@@ -27,6 +27,7 @@ description: LibreChat 部署简介，提供各种托管和网络服务的对比
 |--------------------------------------------|---------------------------|------------------------------------------------------------|----------------------------------------|---------------------------------------------------------|-------------------------|
 | [DigitalOcean](/docs/remote/digitalocean) | 云基础设施 | 直观的界面，价格稳定 | 网络覆盖范围较小 | 适合爱好者及中小型企业 | ✅ 知名，可靠 |
 | [HuggingFace](/docs/remote/huggingface) | AI/ML 解决方案 | 专注于 ML/NLP | 侧重于 ML 应用 | 非常适合 AI/ML 项目 | ✅ 免费 |
+| [OSSDeploy](/docs/remote/ossdeploy) | 托管主机 | 完全托管，含用户管理、LLM 和图像模型 | 低层控制较少 | 一键部署的托管 LibreChat，按日计费 | ✅ 最简单 |
 | [Railway](/docs/remote/railway) | 应用部署 | 简化的应用部署 | 对容器的访问受限 | 非常容易上手 | ✅ 简单 |
 
 ### 网络服务 [#network-services]
@@ -49,7 +50,7 @@ description: LibreChat 部署简介，提供各种托管和网络服务的对比
 
 ## 云厂商集成与配置 [#cloud-vendor-integration-and-configuration]
 
-与云厂商的集成程度各不相同：从支持一键部署 LibreChat 的平台（如 [Railway](/docs/remote/railway)），到利用基础设施即代码（IaC）工具的平台（如使用 Terraform 的 Azure），再到需要手动配置的传统虚拟机设置（以 [DigitalOcean](/docs/remote/digitalocean)、Linode 和 Hetzner 为例）。
+与云厂商的集成程度各不相同：从像 [OSSDeploy](/docs/remote/ossdeploy) 这样的完全托管一键服务，到支持一键部署 LibreChat 的平台（如 [Railway](/docs/remote/railway)），再到利用基础设施即代码（IaC）工具的平台（如使用 Terraform 的 Azure），再到需要手动配置的传统虚拟机设置（以 [DigitalOcean](/docs/remote/digitalocean)、Linode 和 Hetzner 为例）。
 
 ## 基本安全注意事项 [#essential-security-considerations]
 
@@ -118,6 +119,7 @@ description: LibreChat 部署简介，提供各种托管和网络服务的对比
 
 ### 4. 一键部署 (PaaS) [#4-one-click-deployment-paas]
 
+- [OSSDeploy](/docs/remote/ossdeploy)：完全托管的 LibreChat，支持一键部署和按日计费
 - [Railway](/docs/remote/railway)：流行的“一键部署”解决方案
 - Zeabur：引领轻松的一键部署解决方案。
 
